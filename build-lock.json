@@ -1,0 +1,24 @@
+{
+  "openmvs": {
+    "repository": "https://github.com/cdcseacave/openMVS.git",
+    "tag": "v2.4.0",
+    "commit": "58117204c86bbb11a0b25b26a8987676cf11274d"
+  },
+  "vcpkg": {
+    "repository": "https://github.com/microsoft/vcpkg.git",
+    "commit": "542c63f87ed34b6ef34a623a76b34d37162cc41b"
+  },
+  "original_build": {
+    "configuration": "Release",
+    "generator": "Ninja",
+    "msvc": "14.29",
+    "cmake": "4.5.1",
+    "ninja": "1.13.2",
+    "cuda": "11.8",
+    "cuda_architectures": "89",
+    "OpenMVS_USE_CUDA": true,
+    "OpenMVS_BUILD_VIEWER": false,
+    "OpenMVS_USE_PYTHON": true
+  },
+  "recipe_note": "Reusable CLI-only recipe defaults Python OFF; original build Python ON. No byte-identical rebuild claim."
+}

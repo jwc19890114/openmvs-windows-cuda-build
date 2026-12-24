@@ -1,0 +1,29 @@
+{
+  "recorded_date": "2026-12-24",
+  "tested_os": "Windows 10 x64",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "560.94",
+  "gpu_index": 0,
+  "camera_registration": "existing calibrated cameras reused",
+  "images": 40,
+  "dense_max_resolution": 1600,
+  "densify_seconds": 47.31,
+  "dense_points": 1174133,
+  "returncode": 0,
+  "gpu_process_observed": true,
+  "minimal_path": true,
+  "input_hashes_unchanged": true,
+  "limitations": [
+    "No clean-machine installation test",
+    "No alternate GPU or 150-image validation",
+    "Densification timing excludes camera registration and meshing",
+    "Not a model-quality acceptance test"
+  ],
+  "packaged_runtime_retest": {
+    "seconds": 51.02,
+    "dense_points": 1174238,
+    "returncode": 0,
+    "fresh_depth_maps": true,
+    "only_package_and_windows_modules": true
+  }
+}
